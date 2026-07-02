@@ -1,0 +1,221 @@
+*{
+
+}
+body{
+    background-color: rgb(255,255,255);
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+}
+.logo{
+    position: static;
+    width: 80px;
+    margin: 0;
+    padding-top: 20px;
+    padding-right: 0px;
+    padding-left: 20px;
+    cursor: pointer;
+    float: left;
+}
+
+.header{
+    display: block;
+    box-sizing: inherit;
+    min-height: 160px;
+    width: 1300px;
+    text-align: center;
+}
+
+/* Add a black background color to the top navigation */
+.topnav {
+    position: relative;
+    background-color: rgb(255,255,255);
+    overflow: hidden;
+    padding-left: 50px;
+    padding-top: 60px;
+  }
+
+/* Style the links inside the navigation bar */
+.topnav a {
+    float: left;
+    color: #040404;
+    text-align: center;
+    margin: 0;
+    padding-right: 0px;
+    padding-left: 25px;
+    text-decoration: none;
+    font-size: 17px;
+}
+  
+/* Change the color of links on hover */
+.topnav a:hover {
+    color: brown;
+}
+.icon-bar {
+    position: relative;
+    width: 0px; /* Set a specific width */
+    background-color:  rgb(255,255,255); 
+    float: right;
+    display: flex;
+    padding-left: 1px;
+    padding-top: 55px;
+    padding-right: 15px;
+  }
+  .icon-bar a {
+    float: right; 
+    text-align: center; 
+    transition: all 0.3s ease; /* Add transition for hover effects */
+    color: black; /* White text color */
+    font-size: 25px; /* Increased font-size */
+    text-decoration: none;
+    list-style-type: none;
+    margin: 0;
+    padding-left: 30px;
+    justify-content: space-between;
+    display: flex;
+  } 
+  .icon-bar a:hover {
+    color: brown; /* Add a hover color */
+  }
+  .active {
+    background-color: #ecf3f0; /* Add an active/current color */
+  }
+  @media screen and (max-width: 500px) {
+    .icon-bar a {
+      float: none;
+      display: block;
+    }
+  }
+
+#shopnow{
+    font-family: 'Lucida Sans', 'Lucida Sans Regular', 'Lucida Grande', 'Lucida Sans Unicode', Geneva, Verdana, sans-serif;
+    color: rgb(198, 4, 4);
+    font-size: 20px;
+    font-weight: 100px;
+    line-height: 50px;
+    margin: 0px;
+    padding-left: 30px;
+    cursor: pointer;
+    justify-content: left;
+    align-items: center;
+    font-stretch: expanded;
+
+} 
+
+.column{
+    display: block;
+    height: 100vh;
+    box-sizing: inherit;
+    margin-left: auto;
+    margin-right: auto;
+    justify-content: end;
+    align-items: ;
+}
+.new{
+    margin: 0;
+    padding: 0;
+    float: left;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    height: 40vh;
+    width: 105vh;
+    background-image: url(new.jpg);
+    background-size: cover;
+    background-position: center;
+}
+.new a {
+    text-align: center; 
+    transition: all 0.3s ease; /* Add transition for hover effects */
+    color: black; /* White text color */
+    font-size: 25px; /* Increased font-size */
+    text-decoration: none;
+    list-style-type: none;
+    margin: 0;
+    padding-left: 30px;
+    justify-content: space-between;
+    display: flex;
+  } 
+  .new a:hover {
+    color: brown; /* Add a hover color */
+  }
+
+.promo{
+    margin: 0;
+    padding: 0;
+    float: right;
+    justify-content: center;
+    align-items: center;
+    display: flex;
+    width: 111vh;
+    height: 40vh;
+    background-image: url(promo.png);
+    background-size: cover;
+    background-position: center;
+}
+.promo a {
+    text-align: center; 
+    transition: all 0.3s ease; /* Add transition for hover effects */
+    color: black; /* White text color */
+    font-size: 25px; /* Increased font-size */
+    text-decoration: none;
+    list-style-type: none;
+    margin: 0;
+    padding-left: 30px;
+    justify-content: space-between;
+    display: flex;
+  } 
+  .promo a:hover {
+    color: brown; /* Add a hover color */
+  }
+
+.featured{
+    float: right;
+    justify-content: right;
+    align-items: center;
+    display: grid;
+    height: 40vh;
+}
+.featuredproducts{
+    float: right;
+}
+.fproducts{
+    display: grid;
+    grid-template-rows: auto;
+    grid-template-columns: repeat(3, minmax(1px, 1fr));
+    list-style: none;
+    margin: 0;
+    padding: 0;
+    width: 100%;
+    margin-block-start: 1em;
+    margin-block-end: 1em;
+    margin-inline-start: 0px;
+    margin-inline-end: 0px;
+    padding-inline-start: 40px;
+    unicode-bidi: isolate;
+}
+@media (min-width: 768px) {
+    .fproducts {    
+        grid-template-columns: repeat(6, minmax(1px, 1fr));
+    }
+}
+
+
+.footer{
+    float: left;
+    line-height: 50px;
+    display: flex;
+    justify-content: left;
+}
+.footer a{
+    text-align: ;
+    transition: all 0.3s ease;
+    color: black;
+    font-size: 17px;
+    text-decoration: none;
+    list-style-type: none;
+    padding-left: 20px;
+    justify-content: space-between;
+    display: flex;
+}
+.footer a:hover{
+    color: brown;
+}
